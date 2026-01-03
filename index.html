@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <title>ខ្ចីលុយកំប្លែង</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f7f7f7; }
+    .container { max-width: 800px; margin: auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,.1); }
+    h1 { color: #e91e63; }
+    button { background: #4caf50; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; }
+    .joke { margin-top: 20px; font-style: italic; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>😂 គេហទំព័រ ខ្ចីលុយបែបកំប្លែង 😂</h1>
+    <p>សូមស្វាគមន៍! ខ្ចីបាន តែសងមិនដឹងពេលណា 😜</p>
+
+    <h3>បំពេញពាក្យសុំខ្ចីលុយ</h3>
+    <form onsubmit="return joke();">
+      <label>ចំនួនលុយចង់ខ្ចី ($):</label><br><br>
+      <input type="number" required /><br><br>
+      <label>មូលហេតុខ្ចី:</label><br><br>
+      <input type="text" placeholder="ឧ. ចង់ញុំាបាយប៉ាវ" required /><br><br>
+      <button type="submit">ដាក់ពាក្យ</button>
+    </form>
+
+    <div class="joke" id="result"></div>
+  </div>
+
+  <script>
+    function joke() {
+      document.getElementById('result').innerHTML = "❌ សុំទោស! ប្រព័ន្ធយើងកំពុងគ្មានលុយ 😆 សូមទៅខ្ចីមិត្តភក្តិជាមុន!";
+      return false;
+    }
+  </script>
+</body>
+</html>
